@@ -3,6 +3,7 @@ import { Button } from './ui/button'
 
 // comps
 import Nav from "./Nav"
+import MobileNav from "./MobileNav"
 
 type Props = {
   sample?: string
@@ -27,7 +28,9 @@ const Header = ({ sample }: Props) => {
         </div>
 
         {/* Mobile Nav */}
-        <div className="xl:hidden">mobile <nav></nav></div>
+        <div className="xl:hidden">
+          <MobileNav />
+        </div>
 
       </div>
     </header>

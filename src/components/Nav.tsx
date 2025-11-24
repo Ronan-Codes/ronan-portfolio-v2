@@ -1,11 +1,53 @@
 "use client";
 
 import Link from "next/link";
+import { usePathname } from "next/navigation";
+
+const links = [
+  {
+    name: "home",
+    path: "/",
+  },
+  {
+    name: "services",
+    path: "/services",
+  },
+  {
+    name: "resume",
+    path: "/resume",
+  },
+  {
+    name: "work",
+    path: "/work",
+  },
+  {
+    name: "contact",
+    path: "/contact",
+  },
+];
 
 const Nav = () => {
-    return (
-        <nav>Desktop Nav</nav>
-    )
-}
+  const pathname = usePathname();
+  console.log(pathname);
 
-export default Nav
+  return (
+    <nav className="flex gap-8">
+      {links.map((link, i) => {
+        return (
+          <Link
+            href={link.path}
+            key={i}
+            className={`${
+              link.path === pathname &&
+              "text-accentTwo border-b-2 border-accent"
+            } capitalize font-medium hover:text-accentTwo transition-all`}
+          >
+            {link.name}
+          </Link>
+        );
+      })}
+    </nav>
+  );
+};
+
+export default Nav;
