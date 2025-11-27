@@ -12,7 +12,7 @@ const buttonVariants = cva(
       variant: {
         default: "bg-accentTwo text-primaryTwo hover:bg-accentTwo-hover",
         primary: "bg-primaryTwo text-white",
-        outline: "border border-accentTwo bg-transparent text-accentTwo hover:bg-accentTwo hover:text-primary",
+        outline: "border border-accentTwo bg-transparent text-accentTwo hover:bg-accentTwo hover:text-primaryTwo",
         // default: "bg-primary text-primary-foreground hover:bg-primary/90",
         // destructive:
         //   "bg-destructive text-destructive-foreground hover:bg-destructive/90",

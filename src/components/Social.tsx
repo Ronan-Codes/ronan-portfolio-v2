@@ -9,7 +9,7 @@ const socials = [
   {icon: <FaGithub />, path: ""},
 ]
 
-const Social = ({containerStyles, iconStyles} : {containerStyles: any, iconStyles: any}) => {
+const Social = ({containerStyles, iconStyles} : {containerStyles: string, iconStyles: string}) => {
 
   return (
     <div className={containerStyles}>
