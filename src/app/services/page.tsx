@@ -8,7 +8,7 @@ const services = [
     num: "01",
     title: "Software Development",
     description:
-      "Lorem ipsum, dolor sit amet consectetur adipisicing elit amet consectetur adipisicing elit",
+      "ISTQB-certified tester experienced in designing test plans, writing test cases, performing manual testing, and using Cypress for automated regression testing.",
     href: "",
   },
   {
@@ -48,13 +48,19 @@ const Services = () => {
             transition: { delay: 2.4, duration: 0.4, ease: "easeIn" },
           }}
           className="grid grid-cols-1 md:grid-cols-2 gap-[60px]"
+          // className="flex flex-wrap justify-center gap-[60px]"
           // className="grid grid-cols-1 md:grid-cols-2 gap-[60px] md:[&>*:last-child]:col-span-2"
+          // className="
+          //   grid grid-cols-1 md:grid-cols-2 gap-[60px]
+          //   justify-center
+          // "
         >
           {services.map((service, index) => {
             return (
               <div
                 key={index}
                 className="flex-1 flex flex-col justify-center gap-6 group"
+                // className="w-full md:w-[520px] flex flex-col h-full gap-6 group"
               >
                 {/* top */}
                 <div className="w-full flex justify-between items-center">
